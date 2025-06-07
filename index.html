@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fractal Cartographer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="panel">
+    <header>
+      <h1>Fractal Cartographer</h1>
+      <p>Explore Mandelbrot space with smooth zoom, panning, and palette morphing.</p>
+    </header>
+
+    <section class="controls">
+      <label>
+        Iterations
+        <input id="iter" type="range" min="40" max="600" value="220" />
+      </label>
+      <select id="palette">
+        <option value="aurora">Aurora</option>
+        <option value="ember">Ember</option>
+        <option value="ice">Ice</option>
+      </select>
+      <button id="reset">Reset View</button>
+      <span id="hud"></span>
+    </section>
+
+    <canvas id="fractal" width="1100" height="620"></canvas>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
